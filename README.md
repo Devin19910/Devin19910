@@ -29,6 +29,7 @@
 | **[NetPath](https://github.com/Devin19910/netpath)** | Azure network reachability analyzer. It traces the real path hop by hop across NSGs, route tables, peerings and Azure Firewall, with a full explain trace. |
 | **[DriftLock](https://github.com/Devin19910/driftlock)** | Azure IaC drift detector. It ranks live-vs-Terraform drift by blast-radius risk and never auto-applies. |
 | **[Azure Drift Sentinel](https://github.com/Devin19910/azure-drift-sentinel)** | Scores configuration drift by severity and gives ready-to-run `az` CLI fixes. |
+| **[azquickwins](https://github.com/Devin19910/azquickwins)** 🆕 | The Azure security fixes a cloud team can make this week: 14 read-only checks (open Key Vaults/storage, RDP on the internet, the SQL "Allow Azure services" trap, unexported Activity Log, stale secrets), each ranked by blast radius with a ready-to-run `az` fix. |
 | **[mcpwatch](https://github.com/Devin19910/mcpwatch)** 🆕 | Audits AI agent / MCP server configs across Windows, macOS and WSL. It risk-scores what your AI tools are quietly connected to, without exposing secrets, and includes Intune/Jamf fleet mode. |
 
 Every project is fully tested and runs with **zero real credentials** using a built-in demo tenant.
