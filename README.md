@@ -11,10 +11,10 @@
 - **Microsoft 365 Administration** — Exchange, SharePoint, OneDrive, Teams, Purview
 - **Azure Infrastructure** — VMs, Networking, Identity, Entra ID
 - **Endpoint Management** — Intune, Autopilot, Device Compliance
-- **Security & Endpoint Protection** — CrowdStrike, Microsoft Defender, eSentire, Tenable
-- **Network & Secure Access** — Zscaler ZIA / ZPA, zero-trust app segments
+- **Security & Endpoint Protection** — Microsoft Defender, EDR/MDR operations, vulnerability management
+- **Network & Secure Access** — zero-trust network access (ZTNA), secure web gateway, app segmentation
 - **Identity Integrations** — SAML SSO, SCIM provisioning, Conditional Access, app consent governance
-- **Service Management** — Linear service desk, intake automation, runbooks
+- **Service Management** — IT service desk, intake automation, runbooks
 - **Apple Device Management** — Apple Business Manager + Intune
 - **IT Automation** — PowerShell & Python, REST API integrations
 
@@ -58,7 +58,6 @@ Every project is fully tested and runs with **zero real credentials** using a bu
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat&logo=microsoft365&logoColor=white)
-![Zscaler](https://img.shields.io/badge/Zscaler-236BF5?style=flat&logo=zscaler&logoColor=white)
 - Azure / Entra ID
 - Microsoft 365 Administration
 - Exchange Online / SharePoint Online
@@ -76,22 +75,20 @@ Every project is fully tested and runs with **zero real credentials** using a bu
 <td valign="top" width="50%">
 
 **Security**
-![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FC0000?style=flat&logo=crowdstrike&logoColor=white)
 ![Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat&logo=microsoftdefender&logoColor=white)
-- CrowdStrike Falcon
 - Microsoft Defender
-- eSentire MDR
-- Tenable Vulnerability Management
-- Zscaler (ZIA / ZPA)
+- EDR & MDR operations
+- Vulnerability management
+- Zero-trust access (ZTNA / SWG)
+- Conditional Access & identity protection
 
 **Systems & Tools**
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat&logo=linear&logoColor=white)
 ![Apple](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
 - Intune (Endpoint Manager, Remediations)
 - Apple Business Manager / macOS
-- Linear (service desk & automations)
+- IT service desk & workflow automation
 - GitHub / DevOps workflows
 - SQL Server (basic ops & connectivity)
 - Virtual Machines / Hyper-V / Azure VMs
