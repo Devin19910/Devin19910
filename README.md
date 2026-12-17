@@ -38,13 +38,13 @@ Every project is fully tested and runs with **zero real credentials** using a bu
 
 ### 🏆 Recent Highlights
 
-- **Zero-trust access:** rolled out **Zscaler ZIA/ZPA** company-wide. That included app segments for geo-restricted apps, so travelling users stay productive, and private access to Azure file shares through App Connectors.
-- **Modern IT help desk:** stood up a **Linear-based service desk** with self-service intake forms, required-field templates, an AI triage agent and a dynamic-group access model that maintains itself.
-- **SSO & SCIM everywhere:** connected Entra ID single sign-on and automated provisioning for **Claude, Notion, Cursor, Zscaler, Docker, Highspot, eSentire** and more, so access follows HR status automatically.
-- **Mac fleet onboarding:** connected **Apple Business Manager** to **Intune** for zero-touch MacBook setup, and wrote the company's Mac setup standard.
-- **Endpoint automation:** Intune Remediations and platform scripts for software deployment, device inventory and AI-tool auditing across the fleet.
-- **Security & compliance:** SOC 2 evidence collection, a **CIS Level 1** hardening program, a phased **DMARC** rollout plan, MDR operations with **eSentire + CrowdStrike** and vulnerability management with **Tenable**.
-- **Data requests:** ran **Purview eDiscovery** searches and exports for GDPR data subject access requests.
+- **Zero-trust access:** rolled out zero-trust network access and a secure web gateway for a distributed workforce, including location-aware app access for travelling users and private access to Azure file shares without a VPN.
+- **Modern IT help desk:** built a self-service service desk with intake forms, required-field templates, AI-assisted triage and a group-based access model that maintains itself.
+- **SSO & SCIM at scale:** connected Entra ID single sign-on and automated provisioning across a broad SaaS portfolio, so access follows HR status automatically.
+- **Mac fleet onboarding:** zero-touch MacBook setup with **Apple Business Manager + Intune**, plus a written Mac build standard.
+- **Endpoint automation:** Intune Remediations and platform scripts for software deployment, device inventory and AI-tool auditing.
+- **Security & compliance:** audit evidence collection, a **CIS Level 1** hardening program, a phased **DMARC** rollout, and day-to-day MDR and vulnerability management.
+- **Data requests:** **Purview eDiscovery** searches and exports for GDPR data subject access requests.
 
 ---
 
